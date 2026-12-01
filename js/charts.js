@@ -76,7 +76,7 @@ function populateMonthSelect(year) {
   if (!sel) return;
   sel.innerHTML = "";
   const meses2025 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
-  const meses2026 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out"];
+  const meses2026 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov"];
 
   if (year === "2025" || year === "geral")
     meses2025.forEach((m) => {
@@ -93,7 +93,7 @@ function populateMonthSelect(year) {
       sel.appendChild(o);
     });
 
-  sel.value = year === "2025" ? "Dez/2025" : "Out/2026";
+  sel.value = year === "2025" ? "Dez/2025" : "Nov/2026";
 }
 
 function populateNcMonthSelect(year) {
@@ -107,7 +107,7 @@ function populateNcMonthSelect(year) {
   sel.appendChild(all);
 
   const meses2025 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
-  const meses2026 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out"];
+  const meses2026 = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov"];
 
   if (year === "2025" || year === "geral")
     meses2025.forEach((m, i) => {
